@@ -1,0 +1,392 @@
+/* General styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.save-mate-container {
+  width: 100vw;
+  height: 100vh;
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background elements */
+.ellipse {
+  position: absolute;
+  width: 61.25%;
+  height: 107.91%;
+  right: 45.62%;
+  left: -6.88%;
+  bottom: -4.59%;
+  top: -3.32%;
+  background: radial-gradient(50% 50% at 50% 50%, rgba(62, 173, 229, 0.15) 0%, rgba(255, 255, 255, 0) 100%);
+  border-radius: 50%;
+}
+
+/* Logo styles */
+.logo-container {
+  position: absolute;
+  left: 117px;
+  top: 48px;
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.logo .save {
+  color: #3876AF;
+  -webkit-text-stroke: 1px #3876AF;
+}
+
+.logo .mate {
+  color: #000000;
+  font-family: 'Pacifico', cursive;
+  font-size: 24px;
+  -webkit-text-stroke: 0;
+}
+
+.left-content {
+  position: absolute;
+  left: 7.36%;
+  top: 20%; /* Adjusted to accommodate the image */
+  width: 37.57%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  
+}
+
+.left-image-container {
+  width: 100%;
+  margin-bottom: px;
+  position: relative;
+  z-index: 1;
+}
+
+.left-image {
+  width: 80%;
+  height: auto;
+  max-width: 300px;
+
+  
+}
+
+/* Adjust the slogan positioning */
+.slogan {
+   background: linear-gradient(180deg, #5A3092 0%, #5A3092 11.06%, #3EADE5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  
+  margin-top: 20px;
+  width: 100%;
+}
+
+.slogan-line1 {
+  font-size: 42px;
+  line-height: 55px;
+  letter-spacing: -0.05em;
+  font-weight: 300;
+  margin-bottom: 10px;
+ background: linear-gradient(180deg, #5A3092 0%, #5A3092 11.06%, #3EADE5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.slogan-line2 {
+  font-size: 53px;
+  line-height: 55px;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+  background: linear-gradient(180deg, #5A3092 0%, #5A3092 11.06%, #3EADE5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+ 
+}
+
+.tagline {
+  background: linear-gradient(180deg, #5A3092 0%, #5A3092 11.06%, #3EADE5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  
+  font-size: 19px;
+  line-height: 30px;
+  font-weight: 300;
+  transform: rotate(0.319deg);
+  margin-top: 20px;
+}
+
+/* Right content styles */
+.right-content {
+  position: absolute;
+  right: 5.62%;
+  top: 7.03%;
+  width: 31.81%;
+  height: 80%;
+}
+
+/* Toggle button styles */
+.toggle-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 40px;
+  background: rgba(62, 173, 229, 0.22);
+  border-radius: 20px;
+  padding: 5px;
+  width:  auto;
+  margin-left: auto;
+}
+
+.toggle-btn {
+  border: none;
+  padding: 10px 30px;
+  font-size: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  background: transparent;
+  color: #3876AF;
+  font-weight: 500;
+  transition: all 0.6s ease;
+}
+
+.toggle-btn.active {
+  background: #3876AF;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.welcome-back {
+  margin-bottom: 40px;
+}
+
+.welcome-back p {
+  color: #3EADE5;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.brand-name {
+  color: #3876AF;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.brand-name::after {
+  content: "Mate";
+  color: #000000;
+  font-family: 'Pacifico', cursive;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+/* Form styles */
+.login-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 30px;
+}
+
+.form-group label {
+  display: block;
+  color: #3876AF;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-with-icon .input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #3876AF;
+  font-size: 20px;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 15px 15px 15px 50px;
+  border-radius: 10px;
+  border: 1px solid rgba(196, 196, 196, 0.59);
+  font-size: 20px;
+  color: rgba(196, 196, 196, 0.59);
+}
+
+.input-with-icon input:focus {
+  outline: none;
+  border-color: #3876AF;
+}
+
+.login-btn {
+  background: #3876AF;
+  color: #ffffff;
+  border: none;
+  border-radius: 40px;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 25px auto;
+  cursor: pointer;
+  width: 100%;
+  max-width: 200px;
+}
+
+.arrow-icon {
+  margin-left: 10px;
+  font-size: 24px;
+}
+
+.forgot-password {
+  display: block;
+  text-align: right;
+  color: #3876AF;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: underline;
+  margin-top: 20px;
+}
+
+/* Social login */
+.social-login {
+  text-align: center;
+  margin-top: 40px;
+  color: #3876AF;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Footer */
+.footer {
+  position: absolute;
+  bottom: 0.98%;
+  left: 3.25%;
+  width: 35.69%;
+  color: #3876AF;
+  font-size: 18px;
+  font-weight: 450px;
+}
+
+.footer a {
+  color: #3876AF;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Google Sign-In Section */
+.social-auth-section {
+  width: 100%;
+  margin-top: -10px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(196, 196, 196, 0.59);
+}
+
+.divider-text {
+  padding: 0 12px;
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  margin: 10px auto;
+  transition: background 0.3s ease;
+}
+
+.google-btn:hover {
+  background: #f7f7f7;
+}
+
+.google-logo {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+
+/* Customize the Google button */
+div[role="button"] {
+  width: 100% !important;
+  max-width: 300px;
+  height: 44px !important;
+  border-radius: 4px !important;
+  border: 1px solid #DADCE0 !important;
+  box-shadow: none !important;
+  font-family: 'Roboto', sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #3C4043 !important;
+  background: white !important;
+  transition: background-color 0.3s, box-shadow 0.3s !important;
+}
+
+div[role="button"]:hover {
+  background: #F8F9FA !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+}
+
+div[role="button"]:active {
+  background: #F1F3F4 !important;
+}
+
+/* Google logo in the button */
+div[role="button"] div[style*="display: flex"] {
+  padding: 8px !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .google-btn-wrapper {
+    width: 100%;
+  }
+  
+  div[role="button"] {
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+
+/* Rest of your existing CSS remains the same */

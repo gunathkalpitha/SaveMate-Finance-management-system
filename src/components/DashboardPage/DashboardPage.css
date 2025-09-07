@@ -1,0 +1,562 @@
+/* Container and layout */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.logo .save {
+  color: #3876AF;
+}
+
+.logo .mate {
+  color: #333;
+  margin-left: 5px;
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.main-nav span {
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: background-color 0.2s ease;
+  border-radius: 4px;
+  user-select: none;
+}
+
+.main-nav span:hover,
+.main-nav span.active {
+  background-color: #e0e7ff;
+  color: #3876AF;
+}
+
+/* Profile Icon and Dropdown */
+.profile-icon {
+  position: relative;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 8px;
+  font-size: 1.4rem;
+  color: #3876AF;
+  transition: color 0.3s ease;
+}
+
+.profile-icon:hover {
+  color: #3876AF;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 130%; /* just below the icon */
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  min-width: 180px;
+  z-index: 100;
+  font-size: 0.9rem;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f4ff;
+  color: #3876AF;
+}
+
+.logout-item {
+  color: #f44336;
+  font-weight: 600;
+  border-bottom: none;
+}
+
+.logout-item:hover {
+  background-color: #fdecea;
+  color: #d32f2f;
+}
+
+/* Welcome section */
+.welcome-section {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome-message h1 {
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #333;
+  
+}
+
+.total-funds {
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #3876AF;
+  align-items:center;
+  
+  
+}
+.welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.notification-bell {
+  position: relative;
+  cursor: pointer;
+  font-size: 30px;
+  color: #555;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.notification-bell:hover {
+  transform: scale(1.1);
+  color: #4CAF50; /* optional hover color */
+}
+
+
+
+/* Dashboard content layout */
+.dashboard-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Left and right columns */
+.left-column,
+.right-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Sections */
+section {
+  background: #f9fafc;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.03);
+}
+
+/* Section titles */
+section h2 {
+  margin-bottom: 15px;
+  font-weight: 600;
+  color:#3876AF;
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #555;
+}
+
+.form-group input[type="number"],
+.form-group input[type="text"],
+.form-group select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input[type="number"]:focus,
+.form-group input[type="text"]:focus,
+.form-group select:focus {
+  border-color: #3876AF;
+  outline: none;
+}
+
+/* Multiple select for members */
+select[multiple] {
+  height: 120px;
+  resize: vertical;
+}
+
+/* Buttons */
+.submit-btn,
+.withdraw-btn,
+.calculate-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+  background-color: #3876AF;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #2f5c8c;
+}
+
+.withdraw-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.withdraw-btn:hover {
+  background-color: #d32f2f;
+}
+
+.calculate-btn {
+  background-color: #3876AF;
+  color: white;
+}
+
+.calculate-btn:hover {
+  background-color: #3876AF;
+}
+
+/* Transaction History */
+.transaction-history {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.transaction-item {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.transaction-details {
+  font-size: 0.95rem;
+  color: #333;
+  word-break: break-word;
+}
+
+/* Edit and Delete buttons */
+.edit-btn,
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 5px 8px;
+  border-radius: 4px;
+  margin-left: 5px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.edit-btn {
+  color: #3876AF;
+}
+
+.edit-btn:hover {
+  background-color: #e0e7ff;
+}
+
+.delete-btn {
+  color: #f44336;
+}
+
+.delete-btn:hover {
+  background-color: #fdecea;
+
+}
+.open-chat-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4CAF50, #2E7D32); /* nice green gradient */
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px 24px; /* larger padding */
+  border: none;
+  border-radius: 50px; /* pill shape */
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  
+}
+
+.open-chat-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.open-chat-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+/* Chat Window Wrapper */
+/* Chat Window Wrapper */
+.chat-window-wrapper {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 300px;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 1000;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.chat-window-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 12px;
+  font-weight: bold;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Chat Box Container */
+.chat-box-container {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* Messages */
+.chat-messages {
+  height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 5px;
+  margin: 10px 0;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Incoming message */
+.message-in {
+  align-self: flex-start; /* left side */
+  background-color: #e0e0e0;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+  max-width: 75%;
+}
+
+/* Sent message */
+.message-out {
+  align-self: flex-end; /* right side */
+  background-color: #4CAF50;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+  max-width: 75%;
+}
+
+/* Chat Input */
+.chat-input {
+  display: flex;
+  gap: 5px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.chat-input button {
+  padding: 0 12px;
+  border-radius: 50%;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.chat-input button:hover {
+  background-color: #45a049;
+}
+
+.chat-window-header button.close-btn {
+  background-color: #f44336; /* soft red background */
+  color: white; /* white X */
+  border: none;
+  border-radius: 4px; /* slightly rounded corners */
+  font-size: 16px;
+  font-weight: bold;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.chat-window-header button.close-btn:hover {
+  background-color: #d32f2f; /* darker red on hover */
+  transform: scale(1.1); /* subtle pop effect */
+}
+
+
+
+
+/* Profile section */
+.profile-content {
+  background: #f9fafc;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.profile-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  background-color: #3876AF;
+  color: white;
+  font-size: 2.8rem;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+}
+
+.profile-details p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Split expense result */
+.split-result {
+  margin-top: 15px;
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.split-result h3 {
+  margin-bottom: 10px;
+  color: #3876AF;
+}
+/* SplitExpense.css */
+
+.checkbox-list {
+  max-height: 150px; /* adjust height as needed */
+  overflow-y: auto; /* enable vertical scrolling */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px;
+  margin-top: 6px;
+  background-color: #fafafa;
+}
+
+/* Style each label inside the list */
+.checkbox-list label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Checkbox styling */
+.checkbox-list input[type="checkbox"] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* Optional: add custom scrollbar */
+.checkbox-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.checkbox-list::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.checkbox-list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-content {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,408 @@
+.signup-page-team {
+  width: 100%;
+  max-width: 100vw;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow-x: hidden; /* This prevents horizontal scrolling */
+}
+
+/* Back button styling - compact and right-aligned */
+.back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 30px;
+  background: transparent;
+  border: 1px solid #3876AF;
+  color: #3876AF;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: auto; /* Pushes button to right */
+  width: auto;
+  min-width: unset;
+}
+
+.back-button:hover {
+  background: rgba(56, 118, 175, 0.1);
+  transform: none;
+}
+
+.back-button svg {
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.back-button:hover svg {
+  transform: translateX(-2px);
+}
+.logo-container {
+  margin-left: auto;
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+}
+
+.logo .save {
+  color: #3876AF;
+  -webkit-text-stroke: 1px #3876AF;
+}
+
+.logo .mate {
+  color: #000000;
+  font-family: 'Pacifico', cursive;
+  font-size: 24px;
+  -webkit-text-stroke: 0;
+  margin-left: 5px;
+}
+
+.signup-content {
+  display: flex;
+  flex: 1;
+  padding: 40px 60px 100px;
+  gap: 60px;
+  overflow-y: auto;
+}
+
+.signup-left {
+  flex: 1;
+  padding: 40px;
+}
+
+.signup-left h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  background: linear-gradient(180deg, #5A3092 0%, #5A3092 11.06%, #3EADE5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 15px;
+}
+
+.signup-left p {
+  font-size: 20px;
+  color: #3876AF;
+  margin-bottom: 40px;
+}
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #3876AF;
+  font-size: 18px;
+  margin-bottom: 15px;
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+  animation: fadeSlideScaleUp 0.6s ease forwards;
+}
+
+.features-list li:nth-child(1) {
+  animation-delay: 0.3s;
+}
+.features-list li:nth-child(2) {
+  animation-delay: 0.5s;
+}
+.features-list li:nth-child(3) {
+  animation-delay: 0.7s;
+}
+.features-list li:nth-child(4) {
+  animation-delay: 0.9s;
+}
+.features-list li:nth-child(5) {
+  animation-delay: 1.1s;
+}
+.features-list li:nth-child(6) {
+  animation-delay: 1.3s;
+}
+
+@keyframes fadeSlideScaleUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+.signup-right {
+  flex: 1;
+  max-width: 500px;
+  padding: 40px 0;
+}
+
+.account-type-toggle {
+  display: flex;
+  background: rgba(62, 173, 229, 0.22);
+  border-radius: 40px;
+  padding: 5px;
+  margin-bottom: 15px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  background: transparent;
+  color: #3876AF;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 40px;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+  background: #3876AF;
+  color: white;
+  font-weight: 600;
+}
+
+
+.hero-image-container {
+
+width: 100%;
+  margin-bottom: px;
+  position: relative;
+  z-index: 1;
+
+}
+.hero-image {
+  width: 80%;
+  height: auto;
+  max-width: 200px;
+
+  
+}
+
+
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #3876AF;
+  font-weight: 500;
+}
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-with-icon .input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #3876AF;
+  font-size: 20px;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 15px 15px 15px 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(196, 196, 196, 0.59);
+  font-size: 16px;
+  color: #000; /* ✅ Set input text color to black */
+  background-color: white; /* Optional: ensure white background */
+}
+
+
+.role-toggle {
+  display: flex;
+  background: rgba(62, 173, 229, 0.22);
+  border-radius: 40px;
+  padding: 5px;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  background: transparent;
+  color: #3876AF;
+  cursor: pointer;
+  border-radius: 40px;
+}
+
+.role-btn.active {
+  background: #3876AF;
+  color: white;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 15px;
+  background: #3876AF;
+  color: white;
+  border: none;
+  border-radius: 40px;
+  font-size: 18px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: #2c5d8a;
+}
+
+.footer {
+  
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #3876AF;
+  font-size: 16px;
+  padding: 50px 0;
+
+  
+}
+
+.footer a {
+  color: inherit;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .signup-content {
+    flex-direction: column;
+    padding: 20px;
+  }
+  
+  .signup-left,
+  .signup-right {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+  }
+  
+  .header-section {
+    padding: 15px 20px;
+  }
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  margin: 10px auto;
+  transition: background 0.3s ease;
+}
+
+.google-btn:hover {
+  background: #f7f7f7;
+}
+
+.google-logo {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(196, 196, 196, 0.59);
+}
+
+.divider-text {
+  padding: 0 12px;
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.google-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Customize the Google button */
+div[role="button"] {
+  width: 50% !important;
+  max-width: 300px;
+  height: 44px !important;
+  border-radius: 4px !important;
+  border: 1px solid #DADCE0 !important;
+  box-shadow: none !important;
+  font-family: 'Roboto', sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #3C4043 !important;
+  background: white !important;
+  transition: background-color 0.3s, box-shadow 0.3s !important;
+}
+
+div[role="button"]:hover {
+  background: #F8F9FA !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+}
+
+div[role="button"]:active {
+  background: #F1F3F4 !important;
+}
+
+/* Google logo in the button */
+div[role="button"] div[style*="display: flex"] {
+  padding: 8px !important;
+}
+
+@media (max-width: 768px) {
+  .google-btn-wrapper {
+    width: 100%;
+  }
+  
+  div[role="button"] {
+    width: 100% !important;
+    max-width: none !important;
+  }
+}

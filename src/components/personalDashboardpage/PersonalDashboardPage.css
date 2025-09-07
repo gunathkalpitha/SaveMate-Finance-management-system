@@ -1,0 +1,393 @@
+/* Container and layout */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.logo .save {
+  color: #3876AF;
+}
+
+.logo .mate {
+  color: #333;
+  margin-left: 5px;
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.main-nav span {
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: background-color 0.2s ease;
+  border-radius: 4px;
+  user-select: none;
+}
+
+.main-nav span:hover,
+.main-nav span.active {
+  background-color: #e0e7ff;
+  color: #3876AF;
+}
+
+/* Profile Icon and Dropdown */
+.profile-icon {
+  position: relative;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 8px;
+  font-size: 1.4rem;
+  color: #3876AF;
+  transition: color 0.3s ease;
+}
+
+.profile-icon:hover {
+  color: #3876AF;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 130%; /* just below the icon */
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  min-width: 180px;
+  z-index: 100;
+  font-size: 0.9rem;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f4ff;
+  color: #3876AF;
+}
+
+.logout-item {
+  color: #f44336;
+  font-weight: 600;
+  border-bottom: none;
+}
+
+.logout-item:hover {
+  background-color: #fdecea;
+  color: #d32f2f;
+}
+
+/* Welcome section */
+.welcome-section {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome-message h1 {
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #333;
+  
+}
+
+
+.welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.notification-bell {
+  position: relative;
+  cursor: pointer;
+  font-size: 30px;
+  color: #555;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.notification-bell:hover {
+  transform: scale(1.1);
+  color: #4CAF50; /* optional hover color */
+}
+
+
+/* Finance Section */
+.finance-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 0px;
+    box-shadow: none;
+    background-color: transparent;
+}
+
+.finance-card {
+  background: transparent;   /* removed white background */
+  padding: 25px 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  min-width: 250px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.finance-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.finance-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.finance-card p {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* Different color for liabilities */
+.liability-card p {
+  color: #d32f2f;
+}
+
+
+/* Make manage-funds-section a flex container */
+
+.manage-funds-section {
+  display: flex;       /* add this */
+  flex-direction: row; /* horizontal layout */
+  gap: 30px;
+  max-width: 1800px;  /* increase max-width if needed */
+  margin: 0 ;
+  padding: 25px 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Inner container to hold forms and chart side by side */
+.manage-funds-content {
+  display: flex;
+  width: 100%;
+  gap: 80px;
+}
+
+/* Forms take 2/3 width */
+.manage-funds-forms {
+  flex: 2;
+}
+.section-title {
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #3876AF;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #3876AF;
+}
+
+.add-btn {
+  display: inline-block;
+  margin-bottom: 15px;
+  background: #4CAF50;
+  color: white;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #388E3C;
+}
+
+.psubmit-btn {
+  width: 100%;
+  padding: 10px 0;
+  background: #3876AF;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.psubmit-btn:hover {
+  background: #2e5c99;
+}
+
+/* Expense cards */
+.expense-section {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.expense-card {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.expense-card .icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.expense-card h4 {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.expense-card p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Colors per category */
+.expense-card.food { background: #ff6b6b; }
+.expense-card.health { background: #4dabf7; }
+.expense-card.bills { background: #ffa94d; }
+.expense-card.others { background: #845ef7; }
+
+/* Transaction History */
+.ptransaction-history {
+  max-height: 400px;
+  overflow-y: auto;
+    margin: 0px auto;
+    margin-left: 0px;
+    margin-top: 40px;
+}
+
+.transaction-item {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.transaction-details {
+  font-size: 0.95rem;
+  color: #333;
+  word-break: break-word;
+}
+
+/* Edit and Delete buttons */
+.edit-btn,
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 5px 8px;
+  border-radius: 4px;
+  margin-left: 5px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.edit-btn {
+  color: #3876AF;
+}
+
+.edit-btn:hover {
+  background-color: #e0e7ff;
+}
+
+.delete-btn {
+  color: #f44336;
+}
+
+.delete-btn:hover {
+  background-color: #fdecea;
+
+}
+
+
+.expense-section {
+  display: flex;
+  gap: 20px;
+}
+
+.expense-section .expense-cards-container {
+  flex: 2;
+  display: flex;
+  gap: 15px;
+}
+
+
+/* Pie chart takes 1/3 width */
+/* Pie chart container */
+.funds-pie-chart {
+  flex: 1.5; /* increase from 1 to 1.5 to make it wider */
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
